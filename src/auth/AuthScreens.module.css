@@ -1,0 +1,139 @@
+/**
+ * Auth Screens Styles - LinkittyDo Theme
+ */
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, var(--ld-cream) 0%, var(--ld-mint) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.card {
+  background-color: var(--ld-paper);
+  border: var(--border-thick);
+  border-radius: var(--radius-large);
+  box-shadow: var(--shadow-strong);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  z-index: 1;
+}
+
+.title {
+  font-family: var(--font-headline);
+  font-size: 2.5rem;
+  text-align: center;
+  color: var(--ld-ink);
+  margin-bottom: 0.25rem;
+  text-shadow: 3px 3px 0 var(--ld-cream);
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--ld-sage);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--ld-ink);
+}
+
+.input {
+  width: 100%;
+}
+
+.submitBtn {
+  margin-top: 0.5rem;
+  width: 100%;
+  font-size: 1.1rem;
+  padding: 1rem;
+}
+
+.error {
+  background-color: #ffeaea;
+  border: 2px solid var(--ld-pop);
+  border-radius: var(--radius-small);
+  color: var(--ld-pop);
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.switchText {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: var(--ld-sage);
+}
+
+.decoration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.bird {
+  position: absolute;
+  font-size: 3rem;
+  opacity: 0.3;
+  animation: float 6s ease-in-out infinite;
+}
+
+.bird:nth-child(1) {
+  top: 10%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.bird:nth-child(2) {
+  top: 60%;
+  right: 15%;
+  animation-delay: 2s;
+}
+
+.bird:nth-child(3) {
+  bottom: 15%;
+  left: 20%;
+  animation-delay: 4s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 1.5rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+}

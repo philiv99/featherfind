@@ -1,0 +1,142 @@
+/**
+ * Search Panel Styles
+ */
+
+.panel {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 100;
+}
+
+.toggleBtn {
+  width: 48px;
+  height: 48px;
+  background: var(--ld-paper);
+  border: var(--border-thick);
+  border-radius: var(--radius-medium);
+  box-shadow: var(--shadow-soft);
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.open .toggleBtn {
+  border-radius: var(--radius-medium) var(--radius-medium) 0 0;
+}
+
+.content {
+  background: var(--ld-paper);
+  border: var(--border-thick);
+  border-top: none;
+  border-radius: 0 var(--radius-medium) var(--radius-medium) var(--radius-medium);
+  box-shadow: var(--shadow-soft);
+  padding: 1rem;
+  width: 320px;
+  max-height: calc(100vh - 150px);
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-family: var(--font-headline);
+  font-size: 1.25rem;
+  color: var(--ld-ink);
+  margin-bottom: 0.75rem;
+}
+
+.searchInput {
+  width: 100%;
+  margin-bottom: 0.5rem;
+}
+
+.stats {
+  font-size: 0.85rem;
+  color: var(--ld-sage);
+  margin-bottom: 0.75rem;
+}
+
+.results {
+  overflow-y: auto;
+  flex: 1;
+}
+
+.resultItem {
+  width: 100%;
+  text-align: left;
+  background: var(--ld-cream);
+  border: var(--border-thin);
+  border-radius: var(--radius-small);
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  display: block;
+}
+
+.resultItem:hover {
+  background: var(--ld-mint);
+}
+
+.birdName {
+  font-weight: 700;
+  color: var(--ld-ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+
+.birdIcon {
+  font-size: 1.25rem;
+}
+
+.location {
+  font-size: 0.9rem;
+  color: var(--ld-sage);
+  margin-bottom: 0.25rem;
+}
+
+.date {
+  font-size: 0.85rem;
+  color: var(--ld-olive);
+}
+
+.noResults {
+  text-align: center;
+  color: var(--ld-sage);
+  padding: 1rem;
+}
+
+.hint {
+  font-size: 0.9rem;
+  color: var(--ld-sage);
+  margin-bottom: 0.75rem;
+}
+
+.allSightings {
+  padding-top: 0.5rem;
+}
+
+.more {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--ld-olive);
+  padding: 0.5rem;
+}
+
+/* Highlight matches */
+.resultItem :global(mark) {
+  background: var(--ld-pop);
+  color: white;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+@media (max-width: 480px) {
+  .content {
+    width: calc(100vw - 2rem);
+    max-width: 320px;
+  }
+}

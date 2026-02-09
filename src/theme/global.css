@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@400;600;700&display=swap');
+
+:root {
+  /* LinkittyDo Palette */
+  --ld-cream: #FDEC92;
+  --ld-mint: #A9EAD2;
+  --ld-ink: #161813;
+  --ld-pop: #FB2B57;
+  --ld-paper: #EEEDE5;
+  --ld-sage: #5E6554;
+  --ld-olive: #A29A61;
+  --ld-peach: #E7A790;
+
+  /* Typography */
+  --font-headline: 'Bungee', cursive;
+  --font-body: 'Nunito', sans-serif;
+
+  /* Shadows */
+  --shadow-soft: 4px 4px 0px rgba(22, 24, 19, 0.2);
+  --shadow-strong: 6px 6px 0px rgba(22, 24, 19, 0.3);
+
+  /* Borders */
+  --border-thick: 3px solid var(--ld-ink);
+  --border-thin: 2px solid var(--ld-ink);
+
+  /* Radii */
+  --radius-small: 8px;
+  --radius-medium: 12px;
+  --radius-large: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--ld-cream);
+  color: var(--ld-ink);
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-headline);
+  letter-spacing: 1px;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+button:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-strong);
+}
+
+button:active:not(:disabled) {
+  transform: translate(0, 0);
+  box-shadow: none;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+input, textarea {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  border: var(--border-thin);
+  border-radius: var(--radius-small);
+  padding: 0.75rem 1rem;
+  background: var(--ld-paper);
+  color: var(--ld-ink);
+  outline: none;
+  transition: box-shadow 0.2s ease;
+}
+
+input:focus, textarea:focus {
+  box-shadow: 0 0 0 3px var(--ld-mint);
+}
+
+a {
+  color: var(--ld-pop);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Utility Classes */
+.btn-primary {
+  background-color: var(--ld-pop);
+  color: white;
+  border: var(--border-thick);
+  border-radius: var(--radius-medium);
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+  font-size: 1rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-secondary {
+  background-color: var(--ld-mint);
+  color: var(--ld-ink);
+  border: var(--border-thick);
+  border-radius: var(--radius-medium);
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+  font-size: 1rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--ld-ink);
+  border: var(--border-thin);
+  border-radius: var(--radius-medium);
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+}
+
+.card {
+  background-color: var(--ld-paper);
+  border: var(--border-thick);
+  border-radius: var(--radius-large);
+  box-shadow: var(--shadow-soft);
+  padding: 1.5rem;
+}
+
+/* Mapbox overrides */
+.mapboxgl-popup-content {
+  background: var(--ld-paper) !important;
+  border: var(--border-thick) !important;
+  border-radius: var(--radius-medium) !important;
+  box-shadow: var(--shadow-soft) !important;
+  padding: 1rem !important;
+  font-family: var(--font-body) !important;
+}
+
+.mapboxgl-popup-close-button {
+  font-size: 1.5rem !important;
+  color: var(--ld-ink) !important;
+  padding: 0.5rem !important;
+}
+
+.mapboxgl-ctrl-group {
+  border-radius: var(--radius-small) !important;
+  border: var(--border-thin) !important;
+  box-shadow: var(--shadow-soft) !important;
+}

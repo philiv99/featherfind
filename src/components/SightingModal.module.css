@@ -1,0 +1,105 @@
+/**
+ * Sighting Modal Styles
+ */
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(22, 24, 19, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.modal {
+  background: var(--ld-paper);
+  border: var(--border-thick);
+  border-radius: var(--radius-large);
+  box-shadow: var(--shadow-strong);
+  padding: 2rem;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  animation: slideIn 0.2s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.closeBtn {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: var(--ld-ink);
+  cursor: pointer;
+  line-height: 1;
+  padding: 0.25rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-small);
+}
+
+.closeBtn:hover {
+  background: var(--ld-cream);
+  transform: none;
+  box-shadow: none;
+}
+
+.title {
+  font-family: var(--font-headline);
+  font-size: 1.5rem;
+  color: var(--ld-ink);
+  margin-bottom: 0.5rem;
+  padding-right: 2rem;
+}
+
+.coords {
+  font-size: 0.9rem;
+  color: var(--ld-sage);
+  margin-bottom: 1.5rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--ld-ink);
+}
+
+.input {
+  width: 100%;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+}

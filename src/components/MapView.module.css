@@ -1,0 +1,171 @@
+/**
+ * Map View Styles
+ */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.header {
+  background: var(--ld-paper);
+  border-bottom: var(--border-thick);
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo {
+  font-family: var(--font-headline);
+  font-size: 1.75rem;
+  color: var(--ld-ink);
+  margin: 0;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.greeting {
+  font-weight: 600;
+  color: var(--ld-sage);
+}
+
+.mapWrapper {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.map {
+  width: 100%;
+  height: 100%;
+}
+
+.noToken {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: var(--ld-cream);
+  padding: 2rem;
+  text-align: center;
+}
+
+.noToken h2 {
+  font-family: var(--font-headline);
+  margin-bottom: 1rem;
+}
+
+.noToken code {
+  background: var(--ld-paper);
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-small);
+  border: var(--border-thin);
+}
+
+.noToken a {
+  color: var(--ld-pop);
+}
+
+/* Context Menu */
+.contextMenu {
+  position: absolute;
+  background: var(--ld-paper);
+  border: var(--border-thick);
+  border-radius: var(--radius-medium);
+  box-shadow: var(--shadow-strong);
+  z-index: 200;
+  overflow: hidden;
+  min-width: 180px;
+}
+
+.contextMenuItem {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ld-ink);
+  cursor: pointer;
+}
+
+.contextMenuItem:hover {
+  background: var(--ld-mint);
+  transform: none;
+  box-shadow: none;
+}
+
+/* Custom Marker */
+.marker {
+  font-size: 2rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  filter: drop-shadow(2px 2px 2px rgba(0, 0, 0, 0.3));
+}
+
+.marker:hover {
+  transform: scale(1.2);
+}
+
+/* Popup styling (applied via global.css too) */
+.popup h3 {
+  font-family: var(--font-headline);
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: var(--ld-ink);
+}
+
+.popup p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+  color: var(--ld-sage);
+}
+
+/* Help Hint */
+.hint {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ld-paper);
+  border: var(--border-thin);
+  border-radius: var(--radius-medium);
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  color: var(--ld-sage);
+  box-shadow: var(--shadow-soft);
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 0.5rem 1rem;
+  }
+
+  .logo {
+    font-size: 1.25rem;
+  }
+
+  .greeting {
+    display: none;
+  }
+
+  .hint {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.75rem;
+  }
+}
